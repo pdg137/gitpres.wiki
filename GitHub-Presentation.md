@@ -33,6 +33,7 @@ Fancy features that USE Git:
 
 Web features that enhance the experience:
 
+- Online edits
 - Feed
 - Contribution graphs, lists
 - Link to lines of code
