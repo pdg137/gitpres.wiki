@@ -1,0 +1,63 @@
+What is GitHub
+
+- [Git](https://help.github.com/articles/set-up-git/)
+- Company - [335 people](https://github.com/about/team); valued at ~$2B
+- Server setup: ~3 MySQL servers at the core, lots of file servers (2012)
+
+Getting started with GitHub
+
+- Register an account
+- SSH keys - learn SSH!
+- Free for open projects (not required to meet any open source definition)
+- Local Git setup
+
+Data GitHub stores beyond Git
+
+- Accounts
+- Repository lists
+- Forks
+- Comments
+- Pull requests
+- Issues
+
+Philosophical digression
+
+- Is it a good idea to trust a central server that you don't control with all this data?
+- Why doesn't git do these things? ESPECIALLY pull requests.
+
+Fancy features that USE Git:
+
+- Gists
+- Wiki
+- GitHub pages
+
+Web features that enhance the experience:
+
+- Feed
+- Contribution graphs, lists
+- Link to lines of code
+- Downloads
+- Syntax highlighting
+- Fancy file support:
+  * Markdown / Textile formatting
+  * Images
+  * STL (3D) files https://github.com/skalnik/secret-bear-clip/blob/master/stl/clip.stl
+  * GeoJSON https://github.com/benbalter/congressional-districts/blob/gh-pages/IL/04.geojson
+  * ipynb https://github.com/jrjohansson/qutip-lectures/blob/master/Lecture-11-Charge-Qubits.ipynb
+- Search - NOT!
+
+GitHub API
+
+- Git doesn't have an API!!!!!
+- This is great.
+
+More stuff
+
+- GitHub Desktop (Windows/OSX)
+- Atom editor
+
+Building your own mini-GitHub
+
+- gitolite - really easy setup, minimal
+- gitlab
+- other suggestions?
