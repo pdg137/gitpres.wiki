@@ -40,7 +40,7 @@ Web features that enhance the experience:
 - Downloads
 - Syntax highlighting
 - Fancy file support:
-  * Markdown / Textile formatting
+  * Markdown / Textile / reStructuredText formatting
   * Images
   * [STL (3D) files](https://github.com/skalnik/secret-bear-clip/blob/master/stl/clip.stl)
   * [GeoJSON](https://github.com/benbalter/congressional-districts/blob/gh-pages/IL/04.geojson)
