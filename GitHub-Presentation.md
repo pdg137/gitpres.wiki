@@ -29,7 +29,7 @@ Fancy features that USE Git:
 
 - Gists
 - Wiki
-- GitHub pages
+- [GitHub pages](http://www.lvrug.org/)
 
 Web features that enhance the experience:
 
