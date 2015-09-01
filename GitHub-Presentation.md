@@ -35,8 +35,8 @@ Web features that enhance the experience:
 
 - Online edits
 - Feed
-- (Contribution graphs, lists)[https://github.com/rails/rails/graphs/contributors]
-- (Link to lines of code)[https://github.com/rails/rails/blob/master/activemodel/lib/active_model.rb#L50-L54]
+- [Contribution graphs, lists](https://github.com/rails/rails/graphs/contributors)
+- [Link to lines of code](https://github.com/rails/rails/blob/master/activemodel/lib/active_model.rb#L50-L54)
 - Downloads
 - Syntax highlighting
 - Fancy file support:
