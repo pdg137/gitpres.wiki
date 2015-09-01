@@ -41,9 +41,9 @@ Web features that enhance the experience:
 - Fancy file support:
   * Markdown / Textile formatting
   * Images
-  * STL (3D) files https://github.com/skalnik/secret-bear-clip/blob/master/stl/clip.stl
-  * GeoJSON https://github.com/benbalter/congressional-districts/blob/gh-pages/IL/04.geojson
-  * ipynb https://github.com/jrjohansson/qutip-lectures/blob/master/Lecture-11-Charge-Qubits.ipynb
+  * [STL (3D) files](https://github.com/skalnik/secret-bear-clip/blob/master/stl/clip.stl)
+  * [GeoJSON](https://github.com/benbalter/congressional-districts/blob/gh-pages/IL/04.geojson)
+  * [ipynb](https://github.com/jrjohansson/qutip-lectures/blob/master/Lecture-11-Charge-Qubits.ipynb)
 - Search - NOT!
 
 GitHub API
