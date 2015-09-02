@@ -15,6 +15,7 @@ Data GitHub stores beyond Git
 
 - Accounts
 - Organizations
+  * Important for planning long-term access to a project!
 - Repository lists
 - Forks
 - Comments
