@@ -62,8 +62,8 @@ More stuff
 
 Building your own mini-GitHub
 
-- gitolite - really easy setup, minimal
-- gitlab
+- [gitolite](http://gitolite.com/gitolite/index.html) - really easy setup, minimal
+- [GitLab](https://about.gitlab.com/)
 - [cgit](http://git.zx2c4.com/cgit/about/)
 - [Lots of others](https://forge-allura.apache.org/p/allura/wiki/Feature%20Comparison/)
 - other suggestions?
