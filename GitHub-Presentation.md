@@ -15,6 +15,7 @@ Getting started with GitHub
 Data GitHub stores beyond Git
 
 - Accounts
+- Organizations
 - Repository lists
 - Forks
 - Comments
