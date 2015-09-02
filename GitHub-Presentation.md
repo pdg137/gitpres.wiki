@@ -10,7 +10,6 @@ Getting started with GitHub
 - SSH keys - learn SSH!
   * Note different access methods for cloning repos
 - Free for open projects (not required to meet any open source definition)
-- Local Git setup
 
 Data GitHub stores beyond Git
 
