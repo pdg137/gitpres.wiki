@@ -18,8 +18,8 @@ Data GitHub stores beyond Git
   * Important for planning long-term access to a project!
 - Repository lists
 - Forks
-- Comments
 - [Pull requests](https://github.com/rails/rails/pull/21241)
+- Comments
 - Issues
 
 Philosophical digression
