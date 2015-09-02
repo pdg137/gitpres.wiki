@@ -57,8 +57,8 @@ GitHub API
 
 More stuff
 
-- GitHub Desktop (Windows/OSX)
-- Atom editor
+- [GitHub Desktop](https://desktop.github.com/) (Windows/OSX)
+- [Atom editor](https://atom.io/)
 
 Building your own mini-GitHub
 
