@@ -19,7 +19,7 @@ Data GitHub stores beyond Git
 - Repository lists
 - Forks
 - Comments
-- Pull requests
+- [Pull requests](https://github.com/rails/rails/pull/21241)
 - Issues
 
 Philosophical digression
