@@ -19,8 +19,8 @@ Data GitHub stores beyond Git
 - Repository lists
 - Forks
 - [Pull requests](https://github.com/rails/rails/pull/21241)
+- Issues (pull requests are just issues with code)
 - Comments
-- Issues
 
 Philosophical digression
 
