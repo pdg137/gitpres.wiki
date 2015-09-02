@@ -44,7 +44,7 @@ Web features that enhance the experience:
 - Syntax highlighting
 - Fancy file support:
   * Markdown / Textile / reStructuredText formatting
-  * Images
+  * [Images](https://github.com/LasVegasRubyGroup/LasVegasRubyGroup.github.io/blob/master/artwork/las_vegas_ruby_group.png)
   * [STL (3D) files](https://github.com/skalnik/secret-bear-clip/blob/master/stl/clip.stl)
   * [GeoJSON](https://github.com/benbalter/congressional-districts/blob/gh-pages/IL/04.geojson)
   * [ipynb](https://github.com/jrjohansson/qutip-lectures/blob/master/Lecture-11-Charge-Qubits.ipynb)
